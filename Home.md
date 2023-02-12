@@ -83,3 +83,4 @@ indecate image fild
                 return true;
             }
 `
+see complete code[complete html  code](https://github.com/Sultanibnkhalid/validate-image-size-with-js)
