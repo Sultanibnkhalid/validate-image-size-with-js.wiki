@@ -54,18 +54,15 @@ that take the image from the form and chick it
 indecate image fild
 
 `var reader=new FileReader();
-    reader.readAsDataURL(chechphoto.files[0]);
-    
-    reader.onload=function(e){
+ reader.readAsDataURL(chechphoto.files[0]);
+  reader.onload=function(e){
         //متغير يحتوي الصورة
         var image=new Image();
         image.src=e.target.result;
         //الحدث onload يحدث اثناء العملية الحالية 
-        image.onload=function(){
-            
+        image.onload=function(){       
             var height=this.height;
-            var width=this.width;
-            
+            var width=this.width;  
             if(height>600||width>600 ||height<600||width<600){
                 // document.getElementById("error_message").innerHTML="must choose 600*600 image size";
                alert("must choose 600*600 image size");
