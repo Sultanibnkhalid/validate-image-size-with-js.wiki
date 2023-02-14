@@ -40,16 +40,10 @@ form  contains some inputs felds
 
 event `onkeypress` which excute  whine user hold on a key
 that run function `func2` that hold key value
-`
 
-function Func1(){
-       
+`function Func1(){      
 if(event.keyCode<48||event.keyCode>57||(document.getElementById("monthtext").value + (event.keyCode%48)>12)){
-      event.returnValue=false;		}
-		
-		
-	}
-`
+      event.returnValue=false;	}}`
 
 ***
 
