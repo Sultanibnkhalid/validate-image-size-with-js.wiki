@@ -50,11 +50,10 @@ if(event.keyCode<48||event.keyCode>57||(document.getElementById("monthtext").val
 ## then function `CheckFormInput()"`
 which excute when form is submited 
 that take the image from the form and chick it
-`var chechphoto=document.getElementById("p_img");
-`
+`var chechphoto=document.getElementById("p_img");`
 indecate image fild
-`
- var reader=new FileReader();
+
+`var reader=new FileReader();
     reader.readAsDataURL(chechphoto.files[0]);
     
     reader.onload=function(e){
